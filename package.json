@@ -1,0 +1,14 @@
+{"name":"my-electron-app",
+"version":"1.0.0",
+"description":"AniTracker App",
+"license":"ISC",
+"author":"Shahmi",
+"type":"commonjs",
+"main":"index.js",
+"scripts":{
+    "start":"electron ."
+    },
+    "devDependencies":{
+        "electron":"^37.4.0"
+        },
+        "keywords":[]}

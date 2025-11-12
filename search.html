@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css"/>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AniTracker - Search Page</title>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <p align="center"><h1 class="logo" style="text-align:center;">AniTracker App</h1></p>
+    <div class="nav-links">
+      <a href="index.html" class="nav-btn" >Go To Home Page</a>
+      <a href="watchlist.html" class="nav-btn">Go To Watchlist Page</a>
+    </div>
+  </nav>
+
+  <!-- Search Section -->
+  <main>
+    <section id="page-search" class="page">
+      <h2>Search Your Anime</h2>
+      <div class="search-row">
+        <input id="search-input" placeholder="Type Anime Title..."/>
+        <button id="search-btn">Search</button>
+      </div>
+      <div id="results" class="results"></div>
+    </section>
+  </main>
+
+  <!-- Anime Card Template -->
+  <template id="card-template">
+    <div class="card">
+      <img class="poster" src="" alt="poster"/>
+      <div class="card-right">
+        <h2 class="title"></h2>
+        <p class="synopsis"></p>
+        <p class="meta"></p>
+        <div class="card-actions">
+          <button class="add-watchlist">Add to Watchlist</button>
+          <button class="view-mal">Open MyAnimeList</button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <footer>
+    <p>AniTracker Electron by Shahmi — Powered by</p>
+    <p><a href="https://jikan.moe" target="_blank">/ Jikan API /</a></p>
+  </footer>
+
+  <script src="CRUD.js"></script>
+</body>
+</html>

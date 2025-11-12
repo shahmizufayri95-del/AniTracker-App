@@ -1,0 +1,224 @@
+
+/* AniTracker - Orange Dark Theme (style.css) */
+
+body { 
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  background-image: url('./images/anime.png');
+  background-size: cover;     
+  background-repeat: no-repeat; 
+  background-position: center;  
+  background-attachment: fixed;             
+  color: white;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Optional dark overlay to improve text readability */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55); 
+  z-index: -1; 
+}
+
+/* ===== NAVIGATION BAR ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+  padding: 12px 24px;
+  border-bottom: 2px solid orange;
+}
+
+.logo {
+  color: orange;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.nav-links button,
+.nav-links a {
+  background: orange;
+  width: 180px;          
+  height: 30px;          
+  border: none;
+  border-radius: 30px;   
+  color: black;
+  margin-left: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+/* ===== MAIN CONTENT AREA ===== */
+main {
+  padding: 30px 20px;
+  max-width: 1000px;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.3); 
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 165, 0, 0.2);
+}
+
+h2 {
+  color: orange;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ===== SEARCH BOX ===== */
+.search-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-row input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #1f2937;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #fff;
+}
+
+.search-row input::placeholder {
+  color: #aaa;
+}
+
+.search-row button {
+  background: orange;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: bold;
+  border: 2px solid #000;
+  transition: all 0.2s ease;
+}
+
+.search-row button:hover {
+  background: #ffb347;
+  transform: scale(1.05);
+}
+
+/* ===== SEARCH RESULTS GRID ===== */
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e2533;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(255, 165, 0, 0.3);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 10px 0;
+  color: orange;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+/* ===== CARD BUTTONS ===== */
+.card button {
+  margin: 6px 5px 0;
+  background: orange;
+  color: #000;
+  border: 2px solid #000;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.card button:hover {
+  background: #ffa733;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ffb347;
+}
+
+/* ===== WATCHLIST SECTION ===== */
+.watchlist-item {
+  background: #1e2533;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.watchlist-item h3 {
+  color: orange;
+}
+
+.watchlist-item button {
+  background: orange;
+  border: 2px solid #000;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.watchlist-item button:hover {
+  background: #ffb347;
+  transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: white;
+  font-size: 0.9rem;
+  border-top: 1px solid orange;
+  margin-top: 30px;
+}
+
+footer a {
+  color: orange;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  color: #ffb347;
+}
